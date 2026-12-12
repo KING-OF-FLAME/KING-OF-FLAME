@@ -10,7 +10,7 @@
 
 <br/>
 
-<img src="./assets/memory.svg" alt="StateJar, animated: conversation turns pass through a 10-module state pipeline into a jar of state handles, using 48.9% fewer context tokens per turn than replaying full history" width="100%"/>
+<img src="./assets/memory.svg" alt="StateJar memory layer: session history passes through a 10-module state pipeline into versioned state handles, using 48.9% fewer context tokens per turn than full history replay" width="100%"/>
 
 <br/>
 
@@ -26,7 +26,7 @@
 
 **Founder. Researcher. Builder of machines that think and machines that move.**
 
-I design AI systems that remember reliably and act predictably: LLM memory, multi-agent validation, retrieval, and embedded robotics. Final-year B.Tech in AI and Data Science at ADYPU, Pune. Founder of **StateJar** and **Grow On Media**.
+I design AI systems that remember reliably and act predictably: LLM memory, multi-agent validation, retrieval, and embedded robotics. AI engineer based in Pune. Founder of **StateJar** and **Grow On Media**.
 
 </td>
 </tr></table>
