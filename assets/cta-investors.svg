@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 388 214" width="388" height="214" role="img" aria-label="For Investors: StateJar. Patent-pending memory layer for LLMs. 48.9% fewer context tokens per turn. Ask for a walkthrough."><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0d14"/><stop offset="1" stop-color="#121624"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e6cb8f"/><stop offset="1" stop-color="#9b7f3e"/></linearGradient>
+<radialGradient id="vio" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#6d5cff" stop-opacity=".22"/><stop offset="1" stop-color="#6d5cff" stop-opacity="0"/></radialGradient>
+<radialGradient id="amb" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#d4b36a" stop-opacity=".18"/><stop offset="1" stop-color="#d4b36a" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".03"/></pattern>
+<clipPath id="frame"><rect width="388" height="214" rx="14"/></clipPath>
+</defs>
+<rect width="388" height="214" rx="14" fill="url(#bg)"/><rect width="388" height="214" rx="14" fill="url(#grid)"/>
+<g clip-path="url(#frame)"><circle cx="388" cy="0" r="190" fill="url(#amb)"/></g>
+<rect x=".5" y=".5" width="387" height="213" rx="14" fill="none" stroke="#d4b36a" stroke-opacity=".35"/>
+<text x="26" y="40" font-family="Consolas,Menlo,'Courier New',monospace" font-size="12" letter-spacing="3" fill="#d4b36a">01 <tspan fill="#7d8496">/ FOR INVESTORS</tspan></text>
+<text x="26" y="86" font-family="Georgia,'Times New Roman',serif" font-size="32" fill="#f3efe6">StateJar</text>
+<rect x="26" y="100" width="44" height="2" fill="url(#gold)"/>
+<text font-family="Consolas,Menlo,'Courier New',monospace" font-size="13.5" fill="#c9c4b8"><tspan x="26" y="128">Patent-pending memory layer for LLMs.</tspan><tspan x="26" y="149">48.9% fewer context tokens per turn.</tspan></text>
+<rect x="26" y="166" width="336" height="30" rx="6" fill="#d4b36a"/>
+<text x="42" y="186" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" letter-spacing="1" fill="#0a0d14" font-weight="bold">Ask for a walkthrough</text>
+<path d="M336 181h10m-4-4l4 4-4 4" fill="none" stroke="#0a0d14" stroke-width="1.6"><animateTransform attributeName="transform" type="translate" values="0 0;4 0;0 0" dur="1.8s" repeatCount="indefinite"/></path>
+</svg>

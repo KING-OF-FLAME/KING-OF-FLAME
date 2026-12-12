@@ -4,6 +4,9 @@
 
 <br/>
 
+**I build [StateJar](https://statejar.com): a patent-pending memory layer that cuts LLM context tokens by 48.9% per turn.**
+
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-yash--developer-0a0d14?style=flat-square&logo=linkedin&logoColor=d4b36a&labelColor=121624)](https://www.linkedin.com/in/yash-developer)
 [![StateJar](https://img.shields.io/badge/StateJar-statejar.com-0a0d14?style=flat-square&logo=databricks&logoColor=d4b36a&labelColor=121624)](https://statejar.com)
 [![Email](https://img.shields.io/badge/Email-mr.yashraj5233-0a0d14?style=flat-square&logo=gmail&logoColor=d4b36a&labelColor=121624)](mailto:mr.yashraj5233@gmail.com)
@@ -33,13 +36,27 @@ I design AI systems that remember reliably and act predictably: LLM memory, mult
 
 <br/>
 
+<div align="center">
+<a href="mailto:mr.yashraj5233@gmail.com?subject=StateJar%20walkthrough"><img src="./assets/cta-investors.svg" alt="For investors: StateJar, a patent-pending memory layer for LLMs with 48.9% fewer context tokens per turn. Ask for a walkthrough." width="32%"/></a>
+<a href="mailto:mr.yashraj5233@gmail.com?subject=Working%20together"><img src="./assets/cta-companies.svg" alt="For companies: build with me. LLM memory, multi-agent systems, RAG, FastAPI backends and embedded builds. Start a conversation." width="32%"/></a>
+<a href="mailto:mr.yashraj5233@gmail.com?subject=Research%20collaboration"><img src="./assets/cta-research.svg" alt="For researchers: collaborate. 3 publications and 1 patent filed, across memory, agent validation and robotics. Propose a project." width="32%"/></a>
+</div>
+
+<br/>
+
 <img src="./assets/ticker.svg" alt="Focus areas: LLM memory, multi-agent validation, retrieval, embedded robotics" width="100%"/>
 
 <br/><br/>
 
 <img src="./assets/h1.svg" alt="01 Flagship Work" width="100%"/>
 
-**[StateJar](https://statejar.com)** is a deterministic memory layer for multi-session conversational AI. Instead of replaying full chat history, it gives the model structured state handles.
+**[StateJar](https://statejar.com)** is a deterministic memory layer for multi-session conversational AI.
+
+**The problem.** Most LLM apps re-send the whole conversation on every turn, so the token bill grows with every message.
+
+**The approach.** StateJar keeps a structured, versioned state and hands the model only the state handles it needs, instead of replaying full chat history.
+
+**The proof.**
 
 <table>
 <tr><td><b>Architecture</b></td><td>10-module deterministic state pipeline</td></tr>
@@ -117,7 +134,13 @@ I design AI systems that remember reliably and act predictably: LLM memory, mult
 
 <div align="center">
 
-Open to research collaborations, robotics builds and AI engineering roles.
+Investing in AI infrastructure, hiring an AI engineer, or looking for a research partner? Pick a card and write to me.
+
+<br/>
+
+<a href="mailto:mr.yashraj5233@gmail.com?subject=StateJar%20walkthrough"><img src="./assets/cta-investors.svg" alt="For investors: StateJar, a patent-pending memory layer for LLMs with 48.9% fewer context tokens per turn. Ask for a walkthrough." width="32%"/></a>
+<a href="mailto:mr.yashraj5233@gmail.com?subject=Working%20together"><img src="./assets/cta-companies.svg" alt="For companies: build with me. LLM memory, multi-agent systems, RAG, FastAPI backends and embedded builds. Start a conversation." width="32%"/></a>
+<a href="mailto:mr.yashraj5233@gmail.com?subject=Research%20collaboration"><img src="./assets/cta-research.svg" alt="For researchers: collaborate. 3 publications and 1 patent filed, across memory, agent validation and robotics. Propose a project." width="32%"/></a>
 
 <br/>
 
