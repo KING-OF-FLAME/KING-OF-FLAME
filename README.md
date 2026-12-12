@@ -2,16 +2,19 @@
 
 <img src="./assets/header.svg" alt="Yash Raj. AI engineer, founder, researcher." width="100%"/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KING-OF-FLAME/KING-OF-FLAME/output/snake-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/KING-OF-FLAME/KING-OF-FLAME/output/snake-light.svg" alt="Contribution snake game" width="100%"/>
-</picture>
-
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-yash--developer-0a0d14?style=flat-square&logo=linkedin&logoColor=d4b36a&labelColor=121624)](https://www.linkedin.com/in/yash-developer)
 [![StateJar](https://img.shields.io/badge/StateJar-statejar.com-0a0d14?style=flat-square&logo=databricks&logoColor=d4b36a&labelColor=121624)](https://statejar.com)
 [![Email](https://img.shields.io/badge/Email-mr.yashraj5233-0a0d14?style=flat-square&logo=gmail&logoColor=d4b36a&labelColor=121624)](mailto:mr.yashraj5233@gmail.com)
+
+<br/>
+
+<img src="./assets/memory.svg" alt="StateJar, animated: conversation turns pass through a 10-module state pipeline into a jar of state handles, using 48.9% fewer context tokens per turn than replaying full history" width="100%"/>
+
+<br/>
+
+<img src="./assets/stats.svg" alt="By the numbers: 48.9% fewer context tokens, 704 passing tests, 1 patent published, 3 publications, 4 hackathon wins" width="100%"/>
 
 </div>
 
@@ -29,6 +32,10 @@ I design AI systems that remember reliably and act predictably: LLM memory, mult
 </tr></table>
 
 <br/>
+
+<img src="./assets/ticker.svg" alt="Focus areas: LLM memory, multi-agent validation, retrieval, embedded robotics" width="100%"/>
+
+<br/><br/>
 
 <img src="./assets/h1.svg" alt="01 Flagship Work" width="100%"/>
 
