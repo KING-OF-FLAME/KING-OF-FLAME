@@ -9,7 +9,7 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-yash--developer-0a0d14?style=flat-square&logo=linkedin&logoColor=d4b36a&labelColor=121624)](https://linkedin.com/in/yash-developer)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-yash--developer-0a0d14?style=flat-square&logo=linkedin&logoColor=d4b36a&labelColor=121624)](https://www.linkedin.com/in/yash-developer)
 [![StateJar](https://img.shields.io/badge/StateJar-statejar.com-0a0d14?style=flat-square&logo=databricks&logoColor=d4b36a&labelColor=121624)](https://statejar.com)
 [![Email](https://img.shields.io/badge/Email-mr.yashraj5233-0a0d14?style=flat-square&logo=gmail&logoColor=d4b36a&labelColor=121624)](mailto:mr.yashraj5233@gmail.com)
 
@@ -34,13 +34,13 @@ I design AI systems that remember reliably and act predictably: LLM memory, mult
 
 **[StateJar](https://statejar.com)** is a deterministic memory layer for multi-session conversational AI. Instead of replaying full chat history, it gives the model structured state handles.
 
-| | |
-|---|---|
-| **Architecture** | 10-module deterministic state pipeline |
-| **Efficiency** | 48.9% fewer context tokens per turn (benchmarked) |
-| **Reliability** | 704 passing tests, append-only versioning, replayable audit logs |
-| **Stack** | FastAPI, MySQL, React, Railway, Vercel |
-| **Patent** | Indian application 202621017626, published April 2026 |
+<table>
+<tr><td><b>Architecture</b></td><td>10-module deterministic state pipeline</td></tr>
+<tr><td><b>Efficiency</b></td><td>48.9% fewer context tokens per turn (benchmarked)</td></tr>
+<tr><td><b>Reliability</b></td><td>704 passing tests, append-only versioning, replayable audit logs</td></tr>
+<tr><td><b>Stack</b></td><td>FastAPI, MySQL, React, Railway, Vercel</td></tr>
+<tr><td><b>Patent</b></td><td>Indian application 202621017626, published April 2026</td></tr>
+</table>
 
 <br/>
 
@@ -114,7 +114,7 @@ Open to research collaborations, robotics builds and AI engineering roles.
 
 <br/>
 
-<a href="https://linkedin.com/in/yash-developer"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/yash-developer"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:mr.yashraj5233@gmail.com"><img src="https://img.shields.io/badge/Email-Write%20to%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://statejar.com"><img src="https://img.shields.io/badge/StateJar-Visit-d4b36a?style=for-the-badge&logo=googlechrome&logoColor=0a0d14" alt="StateJar"/></a>
 <a href="https://github.com/KING-OF-FLAME"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
