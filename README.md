@@ -1,13 +1,8 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/title-dark.svg"/>
-  <img src="./assets/title-light.svg" alt="Yash Raj. AI engineer, founder, researcher. Building intelligence that remembers." width="100%"/>
-</picture>
-
-**I build [StateJar](https://statejar.com), a patent-pending memory layer that cuts LLM context tokens by 48.9% per turn.**
+<img src="./assets/hero.svg" alt="Yash Raj. AI engineer, founder, researcher. Building intelligence that remembers. Founder of StateJar, a patent-pending memory layer that cuts LLM context tokens by 48.9% per turn. 704 passing tests, 4 hackathon wins, 3 publications, 1 patent filed." width="100%"/>
 
 [LinkedIn](https://www.linkedin.com/in/yash-developer) · [statejar.com](https://statejar.com) · [Email](mailto:mr.yashraj5233@gmail.com)
 
----
+<br/>
 
 <img src="./avatar.png" alt="Yash Raj" width="132" align="left" hspace="16"/>
 
@@ -21,10 +16,7 @@ AI engineer based in Pune. Founder of **StateJar** and **Grow On Media**. Four h
 
 Most LLM apps re-send the whole conversation on every turn, so the token bill grows with every message. [StateJar](https://statejar.com) keeps a structured, versioned state instead and hands the model only the state handles it needs.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/flow-statejar-dark.svg"/>
-  <img src="./assets/flow-statejar-light.svg" alt="How StateJar works: a conversation passes through a 10-module deterministic state pipeline into versioned state handles, and the LLM reads only what it needs. 48.9% fewer context tokens per turn than full history replay." width="100%"/>
-</picture>
+<img src="./assets/flow-statejar.svg" alt="How StateJar works: a conversation passes through a 10-module deterministic state pipeline into versioned state handles, and the LLM reads only what it needs. 48.9% fewer context tokens per turn than full history replay." width="100%"/>
 
 <table>
 <tr><td><b>Result</b></td><td>48.9% fewer context tokens per turn (benchmarked)</td></tr>
@@ -37,19 +29,13 @@ Most LLM apps re-send the whole conversation on every turn, so the token bill gr
 
 Three agents argue before you get an answer. A Proposer drafts, a Critic challenges and a Judge decides, which cuts hallucinations. Every run is cost-audited live. Built with FastAPI, LangGraph and MySQL.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/flow-jury-dark.svg"/>
-  <img src="./assets/flow-jury-light.svg" alt="How The Jury works: a question goes to a Proposer that drafts an answer, a Critic that challenges weak claims, and a Judge that rules on the evidence. The answer ships with a cost audit." width="100%"/>
-</picture>
+<img src="./assets/flow-jury.svg" alt="How The Jury works: a question goes to a Proposer that drafts an answer, a Critic that challenges weak claims, and a Judge that rules on the evidence. The answer ships with a cost audit." width="100%"/>
 
 ## DhartiQ
 
 A multilingual voice and text advisor for marginal farmers, built on retrieval-augmented generation with Python.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/flow-dhartiq-dark.svg"/>
-  <img src="./assets/flow-dhartiq-light.svg" alt="How DhartiQ works: a farmer asks by voice or text in their own language, relevant farming knowledge is retrieved, an LLM generates a grounded answer, and the advice is spoken or written back." width="100%"/>
-</picture>
+<img src="./assets/flow-dhartiq.svg" alt="How DhartiQ works: a farmer asks by voice or text in their own language, relevant farming knowledge is retrieved, an LLM generates a grounded answer, and the advice is spoken or written back." width="100%"/>
 
 ## More projects
 
@@ -89,6 +75,8 @@ A multilingual voice and text advisor for marginal farmers, built on retrieval-a
 </table>
 
 ## Work with me
+
+<a href="mailto:mr.yashraj5233@gmail.com?subject=Hello%20Yash"><img src="./assets/contact.svg" alt="Get in touch. Let's build something that remembers. Email Yash." width="100%"/></a>
 
 - **Investors:** I can walk you through StateJar, the benchmark and the patent. [Ask for a walkthrough](mailto:mr.yashraj5233@gmail.com?subject=StateJar%20walkthrough)
 - **Companies:** I build LLM memory, multi-agent systems, retrieval and FastAPI backends. [Start a conversation](mailto:mr.yashraj5233@gmail.com?subject=Working%20together)
