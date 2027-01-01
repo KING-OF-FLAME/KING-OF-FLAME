@@ -51,10 +51,10 @@ A multilingual voice and text advisor for marginal farmers, built on retrieval-a
 
 | Year | Honour | Role |
 |---|---|---|
-| 2026 | **First Prize**, Hack4Humanity (AI for Good), BRAIN Foundation, IEEE Pune Section, IEEE SIGHT | Team lead |
-| 2026 | **Winner**, Smart India Hackathon, internal round | Team lead |
-| 2025 | **Winner**, National Level Ideathon, Keystone School of Engineering | Team lead |
-| 2025 | **Winner**, Smart India Hackathon, internal round | Team member |
+| 2026 | **First Prize**, Hack4Humanity (AI for Good), BRAIN Foundation, IEEE Pune Section, IEEE SIGHT | Team lead & Developer |
+| 2026 | **Winner**, Smart India Hackathon, internal round | Team lead & Developer |
+| 2025 | **Winner**, National Level Ideathon, Keystone School of Engineering | Team lead & Developer |
+| 2025 | **Winner**, Smart India Hackathon, internal round | Team member & Developer |
 
 ## Publications
 
